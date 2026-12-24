@@ -1,4 +1,4 @@
-# Bloom Planner: 部署包
+# Bloom Planner: 部署包(含密碼頁)
 
 呢個 folder 就係成個網站(靜態,冇 build step)。資料只存喺用家自己部機。
 
@@ -19,3 +19,10 @@
 - 相片牆圖片仍然連去 allinoneplanner2027.my.canva.site/_assets/。個 Canva 網站要保持發佈,否則相片牆變色塊(用家仍然可以自己加相)。
 - 網址一換,本機資料就唔會跟住過去。舊資料要喺舊網址 Settings 下載備份,再喺新網址 Restore。
 - 已移除 Canva 專用 script(`__codeletBootstrap__` 同四個 `/_sdk/`),App 本身功能冇改。
+
+## 密碼頁
+- 打開網址會先見到密碼畫面,同一部機輸入啱一次之後會記住。
+- 密碼檢查喺 `gate.js`,設定喺 `gate-config.js`(只存雜湊,唔存密碼本身)。
+- 想換密碼:喺電腦開 `set-password.html`(放喺 folder 外面,唔好一齊發佈),輸入新密碼,將結果貼入 `gate-config.js`,再發佈一次。之前入過嘅人會被要求輸入新密碼。
+- 想完全取消密碼頁:將 `gate-config.js` 入面嘅內容清空。
+- 限制:呢個只係「大門」。識睇網頁原始碼嘅人可以繞過,擋到一般轉發連結,擋唔到有心人。
