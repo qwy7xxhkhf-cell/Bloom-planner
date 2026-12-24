@@ -1,0 +1,14 @@
+{
+  "name": "Bloom Planner",
+  "short_name": "Bloom",
+  "description": "An all-in-one life planner. Everything stays on your device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBF4E6",
+  "theme_color": "#7A0C2B",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
