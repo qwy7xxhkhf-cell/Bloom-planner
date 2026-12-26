@@ -10,7 +10,7 @@
 - `../set-password.html`:想換密碼先用(放喺 folder 外面,唔好發佈)
 
 ## A. 部署(約 5 分鐘)
-1. Netlify:app.netlify.com/drop,將成個 `bloom-planner-site` folder 拖入去。
+1. Netlify:第一次用 app.netlify.com/drop,將成個 `bloom-planner-site` folder 拖入去。之後更新,入返嗰個 site 嘅 Deploys 頁拖入去,唔好再用 drop 頁(會開新網址)。
    Vercel / GitHub Pages / Cloudflare Pages 都得,Framework 揀 Other,Build Command 留空。
 2. 用 Safari 開個網址 → 分享 → 加入主畫面。
    已經加過主畫面嘅,要先刪走舊 icon 再加。
@@ -51,4 +51,4 @@
 
 ## 其他
 - 相片牆圖片仍然連去 allinoneplanner2027.my.canva.site/_assets/。Canva 網站要保持發佈,否則相片牆變色塊。
-- 網址一換,本機資料唔會跟過去。舊網址 Settings 下載備份,新網址 Restore。
+- 網址一換,本機資料唔會跟過去。舊網址 Settings 嘅「Backup & move devices」按「Download backup file」下載備份檔,新網址同一位置用「Restore from file」還原。
